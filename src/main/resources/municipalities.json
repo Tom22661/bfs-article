@@ -1,0 +1,2468 @@
+﻿{
+  "value": {
+    "0": {
+      "ID": 0,
+      "RegioS": "GM1680",
+      "Code_1": "GM1680",
+      "Naam_2": "Aa en Hunze",
+      "Code_26": "PV22"
+    },
+    "1": {
+      "ID": 1,
+      "RegioS": "GM0358",
+      "Code_1": "GM0358",
+      "Naam_2": "Aalsmeer",
+      "Code_26": "PV27"
+    },
+    "2": {
+      "ID": 2,
+      "RegioS": "GM0197",
+      "Code_1": "GM0197",
+      "Naam_2": "Aalten",
+      "Code_26": "PV25"
+    },
+    "3": {
+      "ID": 3,
+      "RegioS": "GM0059",
+      "Code_1": "GM0059",
+      "Naam_2": "Achtkarspelen",
+      "Code_26": "PV21"
+    },
+    "4": {
+      "ID": 4,
+      "RegioS": "GM0482",
+      "Code_1": "GM0482",
+      "Naam_2": "Alblasserdam",
+      "Code_26": "PV28"
+    },
+    "5": {
+      "ID": 5,
+      "RegioS": "GM0613",
+      "Code_1": "GM0613",
+      "Naam_2": "Albrandswaard",
+      "Code_26": "PV28"
+    },
+    "6": {
+      "ID": 6,
+      "RegioS": "GM0361",
+      "Code_1": "GM0361",
+      "Naam_2": "Alkmaar",
+      "Code_26": "PV27"
+    },
+    "7": {
+      "ID": 7,
+      "RegioS": "GM0141",
+      "Code_1": "GM0141",
+      "Naam_2": "Almelo",
+      "Code_26": "PV23"
+    },
+    "8": {
+      "ID": 8,
+      "RegioS": "GM0034",
+      "Code_1": "GM0034",
+      "Naam_2": "Almere",
+      "Code_26": "PV24"
+    },
+    "9": {
+      "ID": 9,
+      "RegioS": "GM0484",
+      "Code_1": "GM0484",
+      "Naam_2": "Alphen aan den Rijn",
+      "Code_26": "PV28"
+    },
+    "10": {
+      "ID": 10,
+      "RegioS": "GM1723",
+      "Code_1": "GM1723",
+      "Naam_2": "Alphen-Chaam",
+      "Code_26": "PV30"
+    },
+    "11": {
+      "ID": 11,
+      "RegioS": "GM1959",
+      "Code_1": "GM1959",
+      "Naam_2": "Altena",
+      "Code_26": "PV30"
+    },
+    "12": {
+      "ID": 12,
+      "RegioS": "GM0060",
+      "Code_1": "GM0060",
+      "Naam_2": "Ameland",
+      "Code_26": "PV21"
+    },
+    "13": {
+      "ID": 13,
+      "RegioS": "GM0307",
+      "Code_1": "GM0307",
+      "Naam_2": "Amersfoort",
+      "Code_26": "PV26"
+    },
+    "14": {
+      "ID": 14,
+      "RegioS": "GM0362",
+      "Code_1": "GM0362",
+      "Naam_2": "Amstelveen",
+      "Code_26": "PV27"
+    },
+    "15": {
+      "ID": 15,
+      "RegioS": "GM0363",
+      "Code_1": "GM0363",
+      "Naam_2": "Amsterdam",
+      "Code_26": "PV27"
+    },
+    "16": {
+      "ID": 16,
+      "RegioS": "GM0200",
+      "Code_1": "GM0200",
+      "Naam_2": "Apeldoorn",
+      "Code_26": "PV25"
+    },
+    "17": {
+      "ID": 17,
+      "RegioS": "GM0202",
+      "Code_1": "GM0202",
+      "Naam_2": "Arnhem",
+      "Code_26": "PV25"
+    },
+    "18": {
+      "ID": 18,
+      "RegioS": "GM0106",
+      "Code_1": "GM0106",
+      "Naam_2": "Assen",
+      "Code_26": "PV22"
+    },
+    "19": {
+      "ID": 19,
+      "RegioS": "GM0743",
+      "Code_1": "GM0743",
+      "Naam_2": "Asten",
+      "Code_26": "PV30"
+    },
+    "20": {
+      "ID": 20,
+      "RegioS": "GM0744",
+      "Code_1": "GM0744",
+      "Naam_2": "Baarle-Nassau",
+      "Code_26": "PV30"
+    },
+    "21": {
+      "ID": 21,
+      "RegioS": "GM0308",
+      "Code_1": "GM0308",
+      "Naam_2": "Baarn",
+      "Code_26": "PV26"
+    },
+    "22": {
+      "ID": 22,
+      "RegioS": "GM0489",
+      "Code_1": "GM0489",
+      "Naam_2": "Barendrecht",
+      "Code_26": "PV28"
+    },
+    "23": {
+      "ID": 23,
+      "RegioS": "GM0203",
+      "Code_1": "GM0203",
+      "Naam_2": "Barneveld",
+      "Code_26": "PV25"
+    },
+    "24": {
+      "ID": 24,
+      "RegioS": "GM0888",
+      "Code_1": "GM0888",
+      "Naam_2": "Beek",
+      "Code_26": "PV31"
+    },
+    "25": {
+      "ID": 25,
+      "RegioS": "GM1954",
+      "Code_1": "GM1954",
+      "Naam_2": "Beekdaelen",
+      "Code_26": "PV31"
+    },
+    "26": {
+      "ID": 26,
+      "RegioS": "GM0370",
+      "Code_1": "GM0370",
+      "Naam_2": "Beemster",
+      "Code_26": "PV27"
+    },
+    "27": {
+      "ID": 27,
+      "RegioS": "GM0889",
+      "Code_1": "GM0889",
+      "Naam_2": "Beesel",
+      "Code_26": "PV31"
+    },
+    "28": {
+      "ID": 28,
+      "RegioS": "GM1945",
+      "Code_1": "GM1945",
+      "Naam_2": "Berg en Dal",
+      "Code_26": "PV25"
+    },
+    "29": {
+      "ID": 29,
+      "RegioS": "GM1724",
+      "Code_1": "GM1724",
+      "Naam_2": "Bergeijk",
+      "Code_26": "PV30"
+    },
+    "30": {
+      "ID": 30,
+      "RegioS": "GM0893",
+      "Code_1": "GM0893",
+      "Naam_2": "Bergen (L.)",
+      "Code_26": "PV31"
+    },
+    "31": {
+      "ID": 31,
+      "RegioS": "GM0373",
+      "Code_1": "GM0373",
+      "Naam_2": "Bergen (NH.)",
+      "Code_26": "PV27"
+    },
+    "32": {
+      "ID": 32,
+      "RegioS": "GM0748",
+      "Code_1": "GM0748",
+      "Naam_2": "Bergen op Zoom",
+      "Code_26": "PV30"
+    },
+    "33": {
+      "ID": 33,
+      "RegioS": "GM1859",
+      "Code_1": "GM1859",
+      "Naam_2": "Berkelland",
+      "Code_26": "PV25"
+    },
+    "34": {
+      "ID": 34,
+      "RegioS": "GM1721",
+      "Code_1": "GM1721",
+      "Naam_2": "Bernheze",
+      "Code_26": "PV30"
+    },
+    "35": {
+      "ID": 35,
+      "RegioS": "GM0753",
+      "Code_1": "GM0753",
+      "Naam_2": "Best",
+      "Code_26": "PV30"
+    },
+    "36": {
+      "ID": 36,
+      "RegioS": "GM0209",
+      "Code_1": "GM0209",
+      "Naam_2": "Beuningen",
+      "Code_26": "PV25"
+    },
+    "37": {
+      "ID": 37,
+      "RegioS": "GM0375",
+      "Code_1": "GM0375",
+      "Naam_2": "Beverwijk",
+      "Code_26": "PV27"
+    },
+    "38": {
+      "ID": 38,
+      "RegioS": "GM0310",
+      "Code_1": "GM0310",
+      "Naam_2": "De Bilt",
+      "Code_26": "PV26"
+    },
+    "39": {
+      "ID": 39,
+      "RegioS": "GM1728",
+      "Code_1": "GM1728",
+      "Naam_2": "Bladel",
+      "Code_26": "PV30"
+    },
+    "40": {
+      "ID": 40,
+      "RegioS": "GM0376",
+      "Code_1": "GM0376",
+      "Naam_2": "Blaricum",
+      "Code_26": "PV27"
+    },
+    "41": {
+      "ID": 41,
+      "RegioS": "GM0377",
+      "Code_1": "GM0377",
+      "Naam_2": "Bloemendaal",
+      "Code_26": "PV27"
+    },
+    "42": {
+      "ID": 42,
+      "RegioS": "GM1901",
+      "Code_1": "GM1901",
+      "Naam_2": "Bodegraven-Reeuwijk",
+      "Code_26": "PV28"
+    },
+    "43": {
+      "ID": 43,
+      "RegioS": "GM0755",
+      "Code_1": "GM0755",
+      "Naam_2": "Boekel",
+      "Code_26": "PV30"
+    },
+    "44": {
+      "ID": 44,
+      "RegioS": "GM1681",
+      "Code_1": "GM1681",
+      "Naam_2": "Borger-Odoorn",
+      "Code_26": "PV22"
+    },
+    "45": {
+      "ID": 45,
+      "RegioS": "GM0147",
+      "Code_1": "GM0147",
+      "Naam_2": "Borne",
+      "Code_26": "PV23"
+    },
+    "46": {
+      "ID": 46,
+      "RegioS": "GM0654",
+      "Code_1": "GM0654",
+      "Naam_2": "Borsele",
+      "Code_26": "PV29"
+    },
+    "47": {
+      "ID": 47,
+      "RegioS": "GM0756",
+      "Code_1": "GM0756",
+      "Naam_2": "Boxmeer",
+      "Code_26": "PV30"
+    },
+    "48": {
+      "ID": 48,
+      "RegioS": "GM0757",
+      "Code_1": "GM0757",
+      "Naam_2": "Boxtel",
+      "Code_26": "PV30"
+    },
+    "49": {
+      "ID": 49,
+      "RegioS": "GM0758",
+      "Code_1": "GM0758",
+      "Naam_2": "Breda",
+      "Code_26": "PV30"
+    },
+    "50": {
+      "ID": 50,
+      "RegioS": "GM0501",
+      "Code_1": "GM0501",
+      "Naam_2": "Brielle",
+      "Code_26": "PV28"
+    },
+    "51": {
+      "ID": 51,
+      "RegioS": "GM1876",
+      "Code_1": "GM1876",
+      "Naam_2": "Bronckhorst",
+      "Code_26": "PV25"
+    },
+    "52": {
+      "ID": 52,
+      "RegioS": "GM0213",
+      "Code_1": "GM0213",
+      "Naam_2": "Brummen",
+      "Code_26": "PV25"
+    },
+    "53": {
+      "ID": 53,
+      "RegioS": "GM0899",
+      "Code_1": "GM0899",
+      "Naam_2": "Brunssum",
+      "Code_26": "PV31"
+    },
+    "54": {
+      "ID": 54,
+      "RegioS": "GM0312",
+      "Code_1": "GM0312",
+      "Naam_2": "Bunnik",
+      "Code_26": "PV26"
+    },
+    "55": {
+      "ID": 55,
+      "RegioS": "GM0313",
+      "Code_1": "GM0313",
+      "Naam_2": "Bunschoten",
+      "Code_26": "PV26"
+    },
+    "56": {
+      "ID": 56,
+      "RegioS": "GM0214",
+      "Code_1": "GM0214",
+      "Naam_2": "Buren",
+      "Code_26": "PV25"
+    },
+    "57": {
+      "ID": 57,
+      "RegioS": "GM0502",
+      "Code_1": "GM0502",
+      "Naam_2": "Capelle aan den IJssel",
+      "Code_26": "PV28"
+    },
+    "58": {
+      "ID": 58,
+      "RegioS": "GM0383",
+      "Code_1": "GM0383",
+      "Naam_2": "Castricum",
+      "Code_26": "PV27"
+    },
+    "59": {
+      "ID": 59,
+      "RegioS": "GM0109",
+      "Code_1": "GM0109",
+      "Naam_2": "Coevorden",
+      "Code_26": "PV22"
+    },
+    "60": {
+      "ID": 60,
+      "RegioS": "GM1706",
+      "Code_1": "GM1706",
+      "Naam_2": "Cranendonck",
+      "Code_26": "PV30"
+    },
+    "61": {
+      "ID": 61,
+      "RegioS": "GM1684",
+      "Code_1": "GM1684",
+      "Naam_2": "Cuijk",
+      "Code_26": "PV30"
+    },
+    "62": {
+      "ID": 62,
+      "RegioS": "GM0216",
+      "Code_1": "GM0216",
+      "Naam_2": "Culemborg",
+      "Code_26": "PV25"
+    },
+    "63": {
+      "ID": 63,
+      "RegioS": "GM0148",
+      "Code_1": "GM0148",
+      "Naam_2": "Dalfsen",
+      "Code_26": "PV23"
+    },
+    "64": {
+      "ID": 64,
+      "RegioS": "GM1891",
+      "Code_1": "GM1891",
+      "Naam_2": "Dantumadiel",
+      "Code_26": "PV21"
+    },
+    "65": {
+      "ID": 65,
+      "RegioS": "GM0503",
+      "Code_1": "GM0503",
+      "Naam_2": "Delft",
+      "Code_26": "PV28"
+    },
+    "66": {
+      "ID": 66,
+      "RegioS": "GM0762",
+      "Code_1": "GM0762",
+      "Naam_2": "Deurne",
+      "Code_26": "PV30"
+    },
+    "67": {
+      "ID": 67,
+      "RegioS": "GM0150",
+      "Code_1": "GM0150",
+      "Naam_2": "Deventer",
+      "Code_26": "PV23"
+    },
+    "68": {
+      "ID": 68,
+      "RegioS": "GM0384",
+      "Code_1": "GM0384",
+      "Naam_2": "Diemen",
+      "Code_26": "PV27"
+    },
+    "69": {
+      "ID": 69,
+      "RegioS": "GM1774",
+      "Code_1": "GM1774",
+      "Naam_2": "Dinkelland",
+      "Code_26": "PV23"
+    },
+    "70": {
+      "ID": 70,
+      "RegioS": "GM0221",
+      "Code_1": "GM0221",
+      "Naam_2": "Doesburg",
+      "Code_26": "PV25"
+    },
+    "71": {
+      "ID": 71,
+      "RegioS": "GM0222",
+      "Code_1": "GM0222",
+      "Naam_2": "Doetinchem",
+      "Code_26": "PV25"
+    },
+    "72": {
+      "ID": 72,
+      "RegioS": "GM0766",
+      "Code_1": "GM0766",
+      "Naam_2": "Dongen",
+      "Code_26": "PV30"
+    },
+    "73": {
+      "ID": 73,
+      "RegioS": "GM0505",
+      "Code_1": "GM0505",
+      "Naam_2": "Dordrecht",
+      "Code_26": "PV28"
+    },
+    "74": {
+      "ID": 74,
+      "RegioS": "GM0498",
+      "Code_1": "GM0498",
+      "Naam_2": "Drechterland",
+      "Code_26": "PV27"
+    },
+    "75": {
+      "ID": 75,
+      "RegioS": "GM1719",
+      "Code_1": "GM1719",
+      "Naam_2": "Drimmelen",
+      "Code_26": "PV30"
+    },
+    "76": {
+      "ID": 76,
+      "RegioS": "GM0303",
+      "Code_1": "GM0303",
+      "Naam_2": "Dronten",
+      "Code_26": "PV24"
+    },
+    "77": {
+      "ID": 77,
+      "RegioS": "GM0225",
+      "Code_1": "GM0225",
+      "Naam_2": "Druten",
+      "Code_26": "PV25"
+    },
+    "78": {
+      "ID": 78,
+      "RegioS": "GM0226",
+      "Code_1": "GM0226",
+      "Naam_2": "Duiven",
+      "Code_26": "PV25"
+    },
+    "79": {
+      "ID": 79,
+      "RegioS": "GM1711",
+      "Code_1": "GM1711",
+      "Naam_2": "Echt-Susteren",
+      "Code_26": "PV31"
+    },
+    "80": {
+      "ID": 80,
+      "RegioS": "GM0385",
+      "Code_1": "GM0385",
+      "Naam_2": "Edam-Volendam",
+      "Code_26": "PV27"
+    },
+    "81": {
+      "ID": 81,
+      "RegioS": "GM0228",
+      "Code_1": "GM0228",
+      "Naam_2": "Ede",
+      "Code_26": "PV25"
+    },
+    "82": {
+      "ID": 82,
+      "RegioS": "GM0317",
+      "Code_1": "GM0317",
+      "Naam_2": "Eemnes",
+      "Code_26": "PV26"
+    },
+    "83": {
+      "ID": 83,
+      "RegioS": "GM1979",
+      "Code_1": "GM1979",
+      "Naam_2": "Eemsdelta",
+      "Code_26": "PV20"
+    },
+    "84": {
+      "ID": 84,
+      "RegioS": "GM0770",
+      "Code_1": "GM0770",
+      "Naam_2": "Eersel",
+      "Code_26": "PV30"
+    },
+    "85": {
+      "ID": 85,
+      "RegioS": "GM1903",
+      "Code_1": "GM1903",
+      "Naam_2": "Eijsden-Margraten",
+      "Code_26": "PV31"
+    },
+    "86": {
+      "ID": 86,
+      "RegioS": "GM0772",
+      "Code_1": "GM0772",
+      "Naam_2": "Eindhoven",
+      "Code_26": "PV30"
+    },
+    "87": {
+      "ID": 87,
+      "RegioS": "GM0230",
+      "Code_1": "GM0230",
+      "Naam_2": "Elburg",
+      "Code_26": "PV25"
+    },
+    "88": {
+      "ID": 88,
+      "RegioS": "GM0114",
+      "Code_1": "GM0114",
+      "Naam_2": "Emmen",
+      "Code_26": "PV22"
+    },
+    "89": {
+      "ID": 89,
+      "RegioS": "GM0388",
+      "Code_1": "GM0388",
+      "Naam_2": "Enkhuizen",
+      "Code_26": "PV27"
+    },
+    "90": {
+      "ID": 90,
+      "RegioS": "GM0153",
+      "Code_1": "GM0153",
+      "Naam_2": "Enschede",
+      "Code_26": "PV23"
+    },
+    "91": {
+      "ID": 91,
+      "RegioS": "GM0232",
+      "Code_1": "GM0232",
+      "Naam_2": "Epe",
+      "Code_26": "PV25"
+    },
+    "92": {
+      "ID": 92,
+      "RegioS": "GM0233",
+      "Code_1": "GM0233",
+      "Naam_2": "Ermelo",
+      "Code_26": "PV25"
+    },
+    "93": {
+      "ID": 93,
+      "RegioS": "GM0777",
+      "Code_1": "GM0777",
+      "Naam_2": "Etten-Leur",
+      "Code_26": "PV30"
+    },
+    "94": {
+      "ID": 94,
+      "RegioS": "GM1940",
+      "Code_1": "GM1940",
+      "Naam_2": "De Fryske Marren",
+      "Code_26": "PV21"
+    },
+    "95": {
+      "ID": 95,
+      "RegioS": "GM0779",
+      "Code_1": "GM0779",
+      "Naam_2": "Geertruidenberg",
+      "Code_26": "PV30"
+    },
+    "96": {
+      "ID": 96,
+      "RegioS": "GM1771",
+      "Code_1": "GM1771",
+      "Naam_2": "Geldrop-Mierlo",
+      "Code_26": "PV30"
+    },
+    "97": {
+      "ID": 97,
+      "RegioS": "GM1652",
+      "Code_1": "GM1652",
+      "Naam_2": "Gemert-Bakel",
+      "Code_26": "PV30"
+    },
+    "98": {
+      "ID": 98,
+      "RegioS": "GM0907",
+      "Code_1": "GM0907",
+      "Naam_2": "Gennep",
+      "Code_26": "PV31"
+    },
+    "99": {
+      "ID": 99,
+      "RegioS": "GM0784",
+      "Code_1": "GM0784",
+      "Naam_2": "Gilze en Rijen",
+      "Code_26": "PV30"
+    },
+    "100": {
+      "ID": 100,
+      "RegioS": "GM1924",
+      "Code_1": "GM1924",
+      "Naam_2": "Goeree-Overflakkee",
+      "Code_26": "PV28"
+    },
+    "101": {
+      "ID": 101,
+      "RegioS": "GM0664",
+      "Code_1": "GM0664",
+      "Naam_2": "Goes",
+      "Code_26": "PV29"
+    },
+    "102": {
+      "ID": 102,
+      "RegioS": "GM0785",
+      "Code_1": "GM0785",
+      "Naam_2": "Goirle",
+      "Code_26": "PV30"
+    },
+    "103": {
+      "ID": 103,
+      "RegioS": "GM1942",
+      "Code_1": "GM1942",
+      "Naam_2": "Gooise Meren",
+      "Code_26": "PV27"
+    },
+    "104": {
+      "ID": 104,
+      "RegioS": "GM0512",
+      "Code_1": "GM0512",
+      "Naam_2": "Gorinchem",
+      "Code_26": "PV28"
+    },
+    "105": {
+      "ID": 105,
+      "RegioS": "GM0513",
+      "Code_1": "GM0513",
+      "Naam_2": "Gouda",
+      "Code_26": "PV28"
+    },
+    "106": {
+      "ID": 106,
+      "RegioS": "GM0786",
+      "Code_1": "GM0786",
+      "Naam_2": "Grave",
+      "Code_26": "PV30"
+    },
+    "107": {
+      "ID": 107,
+      "RegioS": "GM0518",
+      "Code_1": "GM0518",
+      "Naam_2": "'s-Gravenhage",
+      "Code_26": "PV28"
+    },
+    "108": {
+      "ID": 108,
+      "RegioS": "GM0014",
+      "Code_1": "GM0014",
+      "Naam_2": "Groningen",
+      "Code_26": "PV20"
+    },
+    "109": {
+      "ID": 109,
+      "RegioS": "GM1729",
+      "Code_1": "GM1729",
+      "Naam_2": "Gulpen-Wittem",
+      "Code_26": "PV31"
+    },
+    "110": {
+      "ID": 110,
+      "RegioS": "GM0158",
+      "Code_1": "GM0158",
+      "Naam_2": "Haaksbergen",
+      "Code_26": "PV23"
+    },
+    "111": {
+      "ID": 111,
+      "RegioS": "GM0392",
+      "Code_1": "GM0392",
+      "Naam_2": "Haarlem",
+      "Code_26": "PV27"
+    },
+    "112": {
+      "ID": 112,
+      "RegioS": "GM0394",
+      "Code_1": "GM0394",
+      "Naam_2": "Haarlemmermeer",
+      "Code_26": "PV27"
+    },
+    "113": {
+      "ID": 113,
+      "RegioS": "GM1655",
+      "Code_1": "GM1655",
+      "Naam_2": "Halderberge",
+      "Code_26": "PV30"
+    },
+    "114": {
+      "ID": 114,
+      "RegioS": "GM0160",
+      "Code_1": "GM0160",
+      "Naam_2": "Hardenberg",
+      "Code_26": "PV23"
+    },
+    "115": {
+      "ID": 115,
+      "RegioS": "GM0243",
+      "Code_1": "GM0243",
+      "Naam_2": "Harderwijk",
+      "Code_26": "PV25"
+    },
+    "116": {
+      "ID": 116,
+      "RegioS": "GM0523",
+      "Code_1": "GM0523",
+      "Naam_2": "Hardinxveld-Giessendam",
+      "Code_26": "PV28"
+    },
+    "117": {
+      "ID": 117,
+      "RegioS": "GM0072",
+      "Code_1": "GM0072",
+      "Naam_2": "Harlingen",
+      "Code_26": "PV21"
+    },
+    "118": {
+      "ID": 118,
+      "RegioS": "GM0244",
+      "Code_1": "GM0244",
+      "Naam_2": "Hattem",
+      "Code_26": "PV25"
+    },
+    "119": {
+      "ID": 119,
+      "RegioS": "GM0396",
+      "Code_1": "GM0396",
+      "Naam_2": "Heemskerk",
+      "Code_26": "PV27"
+    },
+    "120": {
+      "ID": 120,
+      "RegioS": "GM0397",
+      "Code_1": "GM0397",
+      "Naam_2": "Heemstede",
+      "Code_26": "PV27"
+    },
+    "121": {
+      "ID": 121,
+      "RegioS": "GM0246",
+      "Code_1": "GM0246",
+      "Naam_2": "Heerde",
+      "Code_26": "PV25"
+    },
+    "122": {
+      "ID": 122,
+      "RegioS": "GM0074",
+      "Code_1": "GM0074",
+      "Naam_2": "Heerenveen",
+      "Code_26": "PV21"
+    },
+    "123": {
+      "ID": 123,
+      "RegioS": "GM0398",
+      "Code_1": "GM0398",
+      "Naam_2": "Heerhugowaard",
+      "Code_26": "PV27"
+    },
+    "124": {
+      "ID": 124,
+      "RegioS": "GM0917",
+      "Code_1": "GM0917",
+      "Naam_2": "Heerlen",
+      "Code_26": "PV31"
+    },
+    "125": {
+      "ID": 125,
+      "RegioS": "GM1658",
+      "Code_1": "GM1658",
+      "Naam_2": "Heeze-Leende",
+      "Code_26": "PV30"
+    },
+    "126": {
+      "ID": 126,
+      "RegioS": "GM0399",
+      "Code_1": "GM0399",
+      "Naam_2": "Heiloo",
+      "Code_26": "PV27"
+    },
+    "127": {
+      "ID": 127,
+      "RegioS": "GM0400",
+      "Code_1": "GM0400",
+      "Naam_2": "Den Helder",
+      "Code_26": "PV27"
+    },
+    "128": {
+      "ID": 128,
+      "RegioS": "GM0163",
+      "Code_1": "GM0163",
+      "Naam_2": "Hellendoorn",
+      "Code_26": "PV23"
+    },
+    "129": {
+      "ID": 129,
+      "RegioS": "GM0530",
+      "Code_1": "GM0530",
+      "Naam_2": "Hellevoetsluis",
+      "Code_26": "PV28"
+    },
+    "130": {
+      "ID": 130,
+      "RegioS": "GM0794",
+      "Code_1": "GM0794",
+      "Naam_2": "Helmond",
+      "Code_26": "PV30"
+    },
+    "131": {
+      "ID": 131,
+      "RegioS": "GM0531",
+      "Code_1": "GM0531",
+      "Naam_2": "Hendrik-Ido-Ambacht",
+      "Code_26": "PV28"
+    },
+    "132": {
+      "ID": 132,
+      "RegioS": "GM0164",
+      "Code_1": "GM0164",
+      "Naam_2": "Hengelo",
+      "Code_26": "PV23"
+    },
+    "133": {
+      "ID": 133,
+      "RegioS": "GM0796",
+      "Code_1": "GM0796",
+      "Naam_2": "'s-Hertogenbosch",
+      "Code_26": "PV30"
+    },
+    "134": {
+      "ID": 134,
+      "RegioS": "GM0252",
+      "Code_1": "GM0252",
+      "Naam_2": "Heumen",
+      "Code_26": "PV25"
+    },
+    "135": {
+      "ID": 135,
+      "RegioS": "GM0797",
+      "Code_1": "GM0797",
+      "Naam_2": "Heusden",
+      "Code_26": "PV30"
+    },
+    "136": {
+      "ID": 136,
+      "RegioS": "GM0534",
+      "Code_1": "GM0534",
+      "Naam_2": "Hillegom",
+      "Code_26": "PV28"
+    },
+    "137": {
+      "ID": 137,
+      "RegioS": "GM0798",
+      "Code_1": "GM0798",
+      "Naam_2": "Hilvarenbeek",
+      "Code_26": "PV30"
+    },
+    "138": {
+      "ID": 138,
+      "RegioS": "GM0402",
+      "Code_1": "GM0402",
+      "Naam_2": "Hilversum",
+      "Code_26": "PV27"
+    },
+    "139": {
+      "ID": 139,
+      "RegioS": "GM1963",
+      "Code_1": "GM1963",
+      "Naam_2": "Hoeksche Waard",
+      "Code_26": "PV28"
+    },
+    "140": {
+      "ID": 140,
+      "RegioS": "GM1735",
+      "Code_1": "GM1735",
+      "Naam_2": "Hof van Twente",
+      "Code_26": "PV23"
+    },
+    "141": {
+      "ID": 141,
+      "RegioS": "GM1966",
+      "Code_1": "GM1966",
+      "Naam_2": "Het Hogeland",
+      "Code_26": "PV20"
+    },
+    "142": {
+      "ID": 142,
+      "RegioS": "GM1911",
+      "Code_1": "GM1911",
+      "Naam_2": "Hollands Kroon",
+      "Code_26": "PV27"
+    },
+    "143": {
+      "ID": 143,
+      "RegioS": "GM0118",
+      "Code_1": "GM0118",
+      "Naam_2": "Hoogeveen",
+      "Code_26": "PV22"
+    },
+    "144": {
+      "ID": 144,
+      "RegioS": "GM0405",
+      "Code_1": "GM0405",
+      "Naam_2": "Hoorn",
+      "Code_26": "PV27"
+    },
+    "145": {
+      "ID": 145,
+      "RegioS": "GM1507",
+      "Code_1": "GM1507",
+      "Naam_2": "Horst aan de Maas",
+      "Code_26": "PV31"
+    },
+    "146": {
+      "ID": 146,
+      "RegioS": "GM0321",
+      "Code_1": "GM0321",
+      "Naam_2": "Houten",
+      "Code_26": "PV26"
+    },
+    "147": {
+      "ID": 147,
+      "RegioS": "GM0406",
+      "Code_1": "GM0406",
+      "Naam_2": "Huizen",
+      "Code_26": "PV27"
+    },
+    "148": {
+      "ID": 148,
+      "RegioS": "GM0677",
+      "Code_1": "GM0677",
+      "Naam_2": "Hulst",
+      "Code_26": "PV29"
+    },
+    "149": {
+      "ID": 149,
+      "RegioS": "GM0353",
+      "Code_1": "GM0353",
+      "Naam_2": "IJsselstein",
+      "Code_26": "PV26"
+    },
+    "150": {
+      "ID": 150,
+      "RegioS": "GM1884",
+      "Code_1": "GM1884",
+      "Naam_2": "Kaag en Braassem",
+      "Code_26": "PV28"
+    },
+    "151": {
+      "ID": 151,
+      "RegioS": "GM0166",
+      "Code_1": "GM0166",
+      "Naam_2": "Kampen",
+      "Code_26": "PV23"
+    },
+    "152": {
+      "ID": 152,
+      "RegioS": "GM0678",
+      "Code_1": "GM0678",
+      "Naam_2": "Kapelle",
+      "Code_26": "PV29"
+    },
+    "153": {
+      "ID": 153,
+      "RegioS": "GM0537",
+      "Code_1": "GM0537",
+      "Naam_2": "Katwijk",
+      "Code_26": "PV28"
+    },
+    "154": {
+      "ID": 154,
+      "RegioS": "GM0928",
+      "Code_1": "GM0928",
+      "Naam_2": "Kerkrade",
+      "Code_26": "PV31"
+    },
+    "155": {
+      "ID": 155,
+      "RegioS": "GM1598",
+      "Code_1": "GM1598",
+      "Naam_2": "Koggenland",
+      "Code_26": "PV27"
+    },
+    "156": {
+      "ID": 156,
+      "RegioS": "GM0542",
+      "Code_1": "GM0542",
+      "Naam_2": "Krimpen aan den IJssel",
+      "Code_26": "PV28"
+    },
+    "157": {
+      "ID": 157,
+      "RegioS": "GM1931",
+      "Code_1": "GM1931",
+      "Naam_2": "Krimpenerwaard",
+      "Code_26": "PV28"
+    },
+    "158": {
+      "ID": 158,
+      "RegioS": "GM1659",
+      "Code_1": "GM1659",
+      "Naam_2": "Laarbeek",
+      "Code_26": "PV30"
+    },
+    "159": {
+      "ID": 159,
+      "RegioS": "GM1685",
+      "Code_1": "GM1685",
+      "Naam_2": "Landerd",
+      "Code_26": "PV30"
+    },
+    "160": {
+      "ID": 160,
+      "RegioS": "GM0882",
+      "Code_1": "GM0882",
+      "Naam_2": "Landgraaf",
+      "Code_26": "PV31"
+    },
+    "161": {
+      "ID": 161,
+      "RegioS": "GM0415",
+      "Code_1": "GM0415",
+      "Naam_2": "Landsmeer",
+      "Code_26": "PV27"
+    },
+    "162": {
+      "ID": 162,
+      "RegioS": "GM0416",
+      "Code_1": "GM0416",
+      "Naam_2": "Langedijk",
+      "Code_26": "PV27"
+    },
+    "163": {
+      "ID": 163,
+      "RegioS": "GM1621",
+      "Code_1": "GM1621",
+      "Naam_2": "Lansingerland",
+      "Code_26": "PV28"
+    },
+    "164": {
+      "ID": 164,
+      "RegioS": "GM0417",
+      "Code_1": "GM0417",
+      "Naam_2": "Laren",
+      "Code_26": "PV27"
+    },
+    "165": {
+      "ID": 165,
+      "RegioS": "GM0080",
+      "Code_1": "GM0080",
+      "Naam_2": "Leeuwarden",
+      "Code_26": "PV21"
+    },
+    "166": {
+      "ID": 166,
+      "RegioS": "GM0546",
+      "Code_1": "GM0546",
+      "Naam_2": "Leiden",
+      "Code_26": "PV28"
+    },
+    "167": {
+      "ID": 167,
+      "RegioS": "GM0547",
+      "Code_1": "GM0547",
+      "Naam_2": "Leiderdorp",
+      "Code_26": "PV28"
+    },
+    "168": {
+      "ID": 168,
+      "RegioS": "GM1916",
+      "Code_1": "GM1916",
+      "Naam_2": "Leidschendam-Voorburg",
+      "Code_26": "PV28"
+    },
+    "169": {
+      "ID": 169,
+      "RegioS": "GM0995",
+      "Code_1": "GM0995",
+      "Naam_2": "Lelystad",
+      "Code_26": "PV24"
+    },
+    "170": {
+      "ID": 170,
+      "RegioS": "GM1640",
+      "Code_1": "GM1640",
+      "Naam_2": "Leudal",
+      "Code_26": "PV31"
+    },
+    "171": {
+      "ID": 171,
+      "RegioS": "GM0327",
+      "Code_1": "GM0327",
+      "Naam_2": "Leusden",
+      "Code_26": "PV26"
+    },
+    "172": {
+      "ID": 172,
+      "RegioS": "GM1705",
+      "Code_1": "GM1705",
+      "Naam_2": "Lingewaard",
+      "Code_26": "PV25"
+    },
+    "173": {
+      "ID": 173,
+      "RegioS": "GM0553",
+      "Code_1": "GM0553",
+      "Naam_2": "Lisse",
+      "Code_26": "PV28"
+    },
+    "174": {
+      "ID": 174,
+      "RegioS": "GM0262",
+      "Code_1": "GM0262",
+      "Naam_2": "Lochem",
+      "Code_26": "PV25"
+    },
+    "175": {
+      "ID": 175,
+      "RegioS": "GM0809",
+      "Code_1": "GM0809",
+      "Naam_2": "Loon op Zand",
+      "Code_26": "PV30"
+    },
+    "176": {
+      "ID": 176,
+      "RegioS": "GM0331",
+      "Code_1": "GM0331",
+      "Naam_2": "Lopik",
+      "Code_26": "PV26"
+    },
+    "177": {
+      "ID": 177,
+      "RegioS": "GM0168",
+      "Code_1": "GM0168",
+      "Naam_2": "Losser",
+      "Code_26": "PV23"
+    },
+    "178": {
+      "ID": 178,
+      "RegioS": "GM0263",
+      "Code_1": "GM0263",
+      "Naam_2": "Maasdriel",
+      "Code_26": "PV25"
+    },
+    "179": {
+      "ID": 179,
+      "RegioS": "GM1641",
+      "Code_1": "GM1641",
+      "Naam_2": "Maasgouw",
+      "Code_26": "PV31"
+    },
+    "180": {
+      "ID": 180,
+      "RegioS": "GM0556",
+      "Code_1": "GM0556",
+      "Naam_2": "Maassluis",
+      "Code_26": "PV28"
+    },
+    "181": {
+      "ID": 181,
+      "RegioS": "GM0935",
+      "Code_1": "GM0935",
+      "Naam_2": "Maastricht",
+      "Code_26": "PV31"
+    },
+    "182": {
+      "ID": 182,
+      "RegioS": "GM0420",
+      "Code_1": "GM0420",
+      "Naam_2": "Medemblik",
+      "Code_26": "PV27"
+    },
+    "183": {
+      "ID": 183,
+      "RegioS": "GM0938",
+      "Code_1": "GM0938",
+      "Naam_2": "Meerssen",
+      "Code_26": "PV31"
+    },
+    "184": {
+      "ID": 184,
+      "RegioS": "GM1948",
+      "Code_1": "GM1948",
+      "Naam_2": "Meierijstad",
+      "Code_26": "PV30"
+    },
+    "185": {
+      "ID": 185,
+      "RegioS": "GM0119",
+      "Code_1": "GM0119",
+      "Naam_2": "Meppel",
+      "Code_26": "PV22"
+    },
+    "186": {
+      "ID": 186,
+      "RegioS": "GM0687",
+      "Code_1": "GM0687",
+      "Naam_2": "Middelburg",
+      "Code_26": "PV29"
+    },
+    "187": {
+      "ID": 187,
+      "RegioS": "GM1842",
+      "Code_1": "GM1842",
+      "Naam_2": "Midden-Delfland",
+      "Code_26": "PV28"
+    },
+    "188": {
+      "ID": 188,
+      "RegioS": "GM1731",
+      "Code_1": "GM1731",
+      "Naam_2": "Midden-Drenthe",
+      "Code_26": "PV22"
+    },
+    "189": {
+      "ID": 189,
+      "RegioS": "GM1952",
+      "Code_1": "GM1952",
+      "Naam_2": "Midden-Groningen",
+      "Code_26": "PV20"
+    },
+    "190": {
+      "ID": 190,
+      "RegioS": "GM0815",
+      "Code_1": "GM0815",
+      "Naam_2": "Mill en Sint Hubert",
+      "Code_26": "PV30"
+    },
+    "191": {
+      "ID": 191,
+      "RegioS": "GM1709",
+      "Code_1": "GM1709",
+      "Naam_2": "Moerdijk",
+      "Code_26": "PV30"
+    },
+    "192": {
+      "ID": 192,
+      "RegioS": "GM1978",
+      "Code_1": "GM1978",
+      "Naam_2": "Molenlanden",
+      "Code_26": "PV28"
+    },
+    "193": {
+      "ID": 193,
+      "RegioS": "GM1955",
+      "Code_1": "GM1955",
+      "Naam_2": "Montferland",
+      "Code_26": "PV25"
+    },
+    "194": {
+      "ID": 194,
+      "RegioS": "GM0335",
+      "Code_1": "GM0335",
+      "Naam_2": "Montfoort",
+      "Code_26": "PV26"
+    },
+    "195": {
+      "ID": 195,
+      "RegioS": "GM0944",
+      "Code_1": "GM0944",
+      "Naam_2": "Mook en Middelaar",
+      "Code_26": "PV31"
+    },
+    "196": {
+      "ID": 196,
+      "RegioS": "GM1740",
+      "Code_1": "GM1740",
+      "Naam_2": "Neder-Betuwe",
+      "Code_26": "PV25"
+    },
+    "197": {
+      "ID": 197,
+      "RegioS": "GM0946",
+      "Code_1": "GM0946",
+      "Naam_2": "Nederweert",
+      "Code_26": "PV31"
+    },
+    "198": {
+      "ID": 198,
+      "RegioS": "GM0356",
+      "Code_1": "GM0356",
+      "Naam_2": "Nieuwegein",
+      "Code_26": "PV26"
+    },
+    "199": {
+      "ID": 199,
+      "RegioS": "GM0569",
+      "Code_1": "GM0569",
+      "Naam_2": "Nieuwkoop",
+      "Code_26": "PV28"
+    },
+    "200": {
+      "ID": 200,
+      "RegioS": "GM0267",
+      "Code_1": "GM0267",
+      "Naam_2": "Nijkerk",
+      "Code_26": "PV25"
+    },
+    "201": {
+      "ID": 201,
+      "RegioS": "GM0268",
+      "Code_1": "GM0268",
+      "Naam_2": "Nijmegen",
+      "Code_26": "PV25"
+    },
+    "202": {
+      "ID": 202,
+      "RegioS": "GM1930",
+      "Code_1": "GM1930",
+      "Naam_2": "Nissewaard",
+      "Code_26": "PV28"
+    },
+    "203": {
+      "ID": 203,
+      "RegioS": "GM1970",
+      "Code_1": "GM1970",
+      "Naam_2": "Noardeast-Fryslân",
+      "Code_26": "PV21"
+    },
+    "204": {
+      "ID": 204,
+      "RegioS": "GM1695",
+      "Code_1": "GM1695",
+      "Naam_2": "Noord-Beveland",
+      "Code_26": "PV29"
+    },
+    "205": {
+      "ID": 205,
+      "RegioS": "GM1699",
+      "Code_1": "GM1699",
+      "Naam_2": "Noordenveld",
+      "Code_26": "PV22"
+    },
+    "206": {
+      "ID": 206,
+      "RegioS": "GM0171",
+      "Code_1": "GM0171",
+      "Naam_2": "Noordoostpolder",
+      "Code_26": "PV24"
+    },
+    "207": {
+      "ID": 207,
+      "RegioS": "GM0575",
+      "Code_1": "GM0575",
+      "Naam_2": "Noordwijk",
+      "Code_26": "PV28"
+    },
+    "208": {
+      "ID": 208,
+      "RegioS": "GM0820",
+      "Code_1": "GM0820",
+      "Naam_2": "Nuenen, Gerwen en Nederwetten",
+      "Code_26": "PV30"
+    },
+    "209": {
+      "ID": 209,
+      "RegioS": "GM0302",
+      "Code_1": "GM0302",
+      "Naam_2": "Nunspeet",
+      "Code_26": "PV25"
+    },
+    "210": {
+      "ID": 210,
+      "RegioS": "GM0579",
+      "Code_1": "GM0579",
+      "Naam_2": "Oegstgeest",
+      "Code_26": "PV28"
+    },
+    "211": {
+      "ID": 211,
+      "RegioS": "GM0823",
+      "Code_1": "GM0823",
+      "Naam_2": "Oirschot",
+      "Code_26": "PV30"
+    },
+    "212": {
+      "ID": 212,
+      "RegioS": "GM0824",
+      "Code_1": "GM0824",
+      "Naam_2": "Oisterwijk",
+      "Code_26": "PV30"
+    },
+    "213": {
+      "ID": 213,
+      "RegioS": "GM1895",
+      "Code_1": "GM1895",
+      "Naam_2": "Oldambt",
+      "Code_26": "PV20"
+    },
+    "214": {
+      "ID": 214,
+      "RegioS": "GM0269",
+      "Code_1": "GM0269",
+      "Naam_2": "Oldebroek",
+      "Code_26": "PV25"
+    },
+    "215": {
+      "ID": 215,
+      "RegioS": "GM0173",
+      "Code_1": "GM0173",
+      "Naam_2": "Oldenzaal",
+      "Code_26": "PV23"
+    },
+    "216": {
+      "ID": 216,
+      "RegioS": "GM1773",
+      "Code_1": "GM1773",
+      "Naam_2": "Olst-Wijhe",
+      "Code_26": "PV23"
+    },
+    "217": {
+      "ID": 217,
+      "RegioS": "GM0175",
+      "Code_1": "GM0175",
+      "Naam_2": "Ommen",
+      "Code_26": "PV23"
+    },
+    "218": {
+      "ID": 218,
+      "RegioS": "GM1586",
+      "Code_1": "GM1586",
+      "Naam_2": "Oost Gelre",
+      "Code_26": "PV25"
+    },
+    "219": {
+      "ID": 219,
+      "RegioS": "GM0826",
+      "Code_1": "GM0826",
+      "Naam_2": "Oosterhout",
+      "Code_26": "PV30"
+    },
+    "220": {
+      "ID": 220,
+      "RegioS": "GM0085",
+      "Code_1": "GM0085",
+      "Naam_2": "Ooststellingwerf",
+      "Code_26": "PV21"
+    },
+    "221": {
+      "ID": 221,
+      "RegioS": "GM0431",
+      "Code_1": "GM0431",
+      "Naam_2": "Oostzaan",
+      "Code_26": "PV27"
+    },
+    "222": {
+      "ID": 222,
+      "RegioS": "GM0432",
+      "Code_1": "GM0432",
+      "Naam_2": "Opmeer",
+      "Code_26": "PV27"
+    },
+    "223": {
+      "ID": 223,
+      "RegioS": "GM0086",
+      "Code_1": "GM0086",
+      "Naam_2": "Opsterland",
+      "Code_26": "PV21"
+    },
+    "224": {
+      "ID": 224,
+      "RegioS": "GM0828",
+      "Code_1": "GM0828",
+      "Naam_2": "Oss",
+      "Code_26": "PV30"
+    },
+    "225": {
+      "ID": 225,
+      "RegioS": "GM1509",
+      "Code_1": "GM1509",
+      "Naam_2": "Oude IJsselstreek",
+      "Code_26": "PV25"
+    },
+    "226": {
+      "ID": 226,
+      "RegioS": "GM0437",
+      "Code_1": "GM0437",
+      "Naam_2": "Ouder-Amstel",
+      "Code_26": "PV27"
+    },
+    "227": {
+      "ID": 227,
+      "RegioS": "GM0589",
+      "Code_1": "GM0589",
+      "Naam_2": "Oudewater",
+      "Code_26": "PV26"
+    },
+    "228": {
+      "ID": 228,
+      "RegioS": "GM1734",
+      "Code_1": "GM1734",
+      "Naam_2": "Overbetuwe",
+      "Code_26": "PV25"
+    },
+    "229": {
+      "ID": 229,
+      "RegioS": "GM0590",
+      "Code_1": "GM0590",
+      "Naam_2": "Papendrecht",
+      "Code_26": "PV28"
+    },
+    "230": {
+      "ID": 230,
+      "RegioS": "GM1894",
+      "Code_1": "GM1894",
+      "Naam_2": "Peel en Maas",
+      "Code_26": "PV31"
+    },
+    "231": {
+      "ID": 231,
+      "RegioS": "GM0765",
+      "Code_1": "GM0765",
+      "Naam_2": "Pekela",
+      "Code_26": "PV20"
+    },
+    "232": {
+      "ID": 232,
+      "RegioS": "GM1926",
+      "Code_1": "GM1926",
+      "Naam_2": "Pijnacker-Nootdorp",
+      "Code_26": "PV28"
+    },
+    "233": {
+      "ID": 233,
+      "RegioS": "GM0439",
+      "Code_1": "GM0439",
+      "Naam_2": "Purmerend",
+      "Code_26": "PV27"
+    },
+    "234": {
+      "ID": 234,
+      "RegioS": "GM0273",
+      "Code_1": "GM0273",
+      "Naam_2": "Putten",
+      "Code_26": "PV25"
+    },
+    "235": {
+      "ID": 235,
+      "RegioS": "GM0177",
+      "Code_1": "GM0177",
+      "Naam_2": "Raalte",
+      "Code_26": "PV23"
+    },
+    "236": {
+      "ID": 236,
+      "RegioS": "GM0703",
+      "Code_1": "GM0703",
+      "Naam_2": "Reimerswaal",
+      "Code_26": "PV29"
+    },
+    "237": {
+      "ID": 237,
+      "RegioS": "GM0274",
+      "Code_1": "GM0274",
+      "Naam_2": "Renkum",
+      "Code_26": "PV25"
+    },
+    "238": {
+      "ID": 238,
+      "RegioS": "GM0339",
+      "Code_1": "GM0339",
+      "Naam_2": "Renswoude",
+      "Code_26": "PV26"
+    },
+    "239": {
+      "ID": 239,
+      "RegioS": "GM1667",
+      "Code_1": "GM1667",
+      "Naam_2": "Reusel-De Mierden",
+      "Code_26": "PV30"
+    },
+    "240": {
+      "ID": 240,
+      "RegioS": "GM0275",
+      "Code_1": "GM0275",
+      "Naam_2": "Rheden",
+      "Code_26": "PV25"
+    },
+    "241": {
+      "ID": 241,
+      "RegioS": "GM0340",
+      "Code_1": "GM0340",
+      "Naam_2": "Rhenen",
+      "Code_26": "PV26"
+    },
+    "242": {
+      "ID": 242,
+      "RegioS": "GM0597",
+      "Code_1": "GM0597",
+      "Naam_2": "Ridderkerk",
+      "Code_26": "PV28"
+    },
+    "243": {
+      "ID": 243,
+      "RegioS": "GM1742",
+      "Code_1": "GM1742",
+      "Naam_2": "Rijssen-Holten",
+      "Code_26": "PV23"
+    },
+    "244": {
+      "ID": 244,
+      "RegioS": "GM0603",
+      "Code_1": "GM0603",
+      "Naam_2": "Rijswijk",
+      "Code_26": "PV28"
+    },
+    "245": {
+      "ID": 245,
+      "RegioS": "GM1669",
+      "Code_1": "GM1669",
+      "Naam_2": "Roerdalen",
+      "Code_26": "PV31"
+    },
+    "246": {
+      "ID": 246,
+      "RegioS": "GM0957",
+      "Code_1": "GM0957",
+      "Naam_2": "Roermond",
+      "Code_26": "PV31"
+    },
+    "247": {
+      "ID": 247,
+      "RegioS": "GM0736",
+      "Code_1": "GM0736",
+      "Naam_2": "De Ronde Venen",
+      "Code_26": "PV26"
+    },
+    "248": {
+      "ID": 248,
+      "RegioS": "GM1674",
+      "Code_1": "GM1674",
+      "Naam_2": "Roosendaal",
+      "Code_26": "PV30"
+    },
+    "249": {
+      "ID": 249,
+      "RegioS": "GM0599",
+      "Code_1": "GM0599",
+      "Naam_2": "Rotterdam",
+      "Code_26": "PV28"
+    },
+    "250": {
+      "ID": 250,
+      "RegioS": "GM0277",
+      "Code_1": "GM0277",
+      "Naam_2": "Rozendaal",
+      "Code_26": "PV25"
+    },
+    "251": {
+      "ID": 251,
+      "RegioS": "GM0840",
+      "Code_1": "GM0840",
+      "Naam_2": "Rucphen",
+      "Code_26": "PV30"
+    },
+    "252": {
+      "ID": 252,
+      "RegioS": "GM0441",
+      "Code_1": "GM0441",
+      "Naam_2": "Schagen",
+      "Code_26": "PV27"
+    },
+    "253": {
+      "ID": 253,
+      "RegioS": "GM0279",
+      "Code_1": "GM0279",
+      "Naam_2": "Scherpenzeel",
+      "Code_26": "PV25"
+    },
+    "254": {
+      "ID": 254,
+      "RegioS": "GM0606",
+      "Code_1": "GM0606",
+      "Naam_2": "Schiedam",
+      "Code_26": "PV28"
+    },
+    "255": {
+      "ID": 255,
+      "RegioS": "GM0088",
+      "Code_1": "GM0088",
+      "Naam_2": "Schiermonnikoog",
+      "Code_26": "PV21"
+    },
+    "256": {
+      "ID": 256,
+      "RegioS": "GM1676",
+      "Code_1": "GM1676",
+      "Naam_2": "Schouwen-Duiveland",
+      "Code_26": "PV29"
+    },
+    "257": {
+      "ID": 257,
+      "RegioS": "GM0965",
+      "Code_1": "GM0965",
+      "Naam_2": "Simpelveld",
+      "Code_26": "PV31"
+    },
+    "258": {
+      "ID": 258,
+      "RegioS": "GM1702",
+      "Code_1": "GM1702",
+      "Naam_2": "Sint Anthonis",
+      "Code_26": "PV30"
+    },
+    "259": {
+      "ID": 259,
+      "RegioS": "GM0845",
+      "Code_1": "GM0845",
+      "Naam_2": "Sint-Michielsgestel",
+      "Code_26": "PV30"
+    },
+    "260": {
+      "ID": 260,
+      "RegioS": "GM1883",
+      "Code_1": "GM1883",
+      "Naam_2": "Sittard-Geleen",
+      "Code_26": "PV31"
+    },
+    "261": {
+      "ID": 261,
+      "RegioS": "GM0610",
+      "Code_1": "GM0610",
+      "Naam_2": "Sliedrecht",
+      "Code_26": "PV28"
+    },
+    "262": {
+      "ID": 262,
+      "RegioS": "GM1714",
+      "Code_1": "GM1714",
+      "Naam_2": "Sluis",
+      "Code_26": "PV29"
+    },
+    "263": {
+      "ID": 263,
+      "RegioS": "GM0090",
+      "Code_1": "GM0090",
+      "Naam_2": "Smallingerland",
+      "Code_26": "PV21"
+    },
+    "264": {
+      "ID": 264,
+      "RegioS": "GM0342",
+      "Code_1": "GM0342",
+      "Naam_2": "Soest",
+      "Code_26": "PV26"
+    },
+    "265": {
+      "ID": 265,
+      "RegioS": "GM0847",
+      "Code_1": "GM0847",
+      "Naam_2": "Someren",
+      "Code_26": "PV30"
+    },
+    "266": {
+      "ID": 266,
+      "RegioS": "GM0848",
+      "Code_1": "GM0848",
+      "Naam_2": "Son en Breugel",
+      "Code_26": "PV30"
+    },
+    "267": {
+      "ID": 267,
+      "RegioS": "GM0037",
+      "Code_1": "GM0037",
+      "Naam_2": "Stadskanaal",
+      "Code_26": "PV20"
+    },
+    "268": {
+      "ID": 268,
+      "RegioS": "GM0180",
+      "Code_1": "GM0180",
+      "Naam_2": "Staphorst",
+      "Code_26": "PV23"
+    },
+    "269": {
+      "ID": 269,
+      "RegioS": "GM0532",
+      "Code_1": "GM0532",
+      "Naam_2": "Stede Broec",
+      "Code_26": "PV27"
+    },
+    "270": {
+      "ID": 270,
+      "RegioS": "GM0851",
+      "Code_1": "GM0851",
+      "Naam_2": "Steenbergen",
+      "Code_26": "PV30"
+    },
+    "271": {
+      "ID": 271,
+      "RegioS": "GM1708",
+      "Code_1": "GM1708",
+      "Naam_2": "Steenwijkerland",
+      "Code_26": "PV23"
+    },
+    "272": {
+      "ID": 272,
+      "RegioS": "GM0971",
+      "Code_1": "GM0971",
+      "Naam_2": "Stein",
+      "Code_26": "PV31"
+    },
+    "273": {
+      "ID": 273,
+      "RegioS": "GM1904",
+      "Code_1": "GM1904",
+      "Naam_2": "Stichtse Vecht",
+      "Code_26": "PV26"
+    },
+    "274": {
+      "ID": 274,
+      "RegioS": "GM1900",
+      "Code_1": "GM1900",
+      "Naam_2": "Súdwest-Fryslân",
+      "Code_26": "PV21"
+    },
+    "275": {
+      "ID": 275,
+      "RegioS": "GM0715",
+      "Code_1": "GM0715",
+      "Naam_2": "Terneuzen",
+      "Code_26": "PV29"
+    },
+    "276": {
+      "ID": 276,
+      "RegioS": "GM0093",
+      "Code_1": "GM0093",
+      "Naam_2": "Terschelling",
+      "Code_26": "PV21"
+    },
+    "277": {
+      "ID": 277,
+      "RegioS": "GM0448",
+      "Code_1": "GM0448",
+      "Naam_2": "Texel",
+      "Code_26": "PV27"
+    },
+    "278": {
+      "ID": 278,
+      "RegioS": "GM1525",
+      "Code_1": "GM1525",
+      "Naam_2": "Teylingen",
+      "Code_26": "PV28"
+    },
+    "279": {
+      "ID": 279,
+      "RegioS": "GM0716",
+      "Code_1": "GM0716",
+      "Naam_2": "Tholen",
+      "Code_26": "PV29"
+    },
+    "280": {
+      "ID": 280,
+      "RegioS": "GM0281",
+      "Code_1": "GM0281",
+      "Naam_2": "Tiel",
+      "Code_26": "PV25"
+    },
+    "281": {
+      "ID": 281,
+      "RegioS": "GM0855",
+      "Code_1": "GM0855",
+      "Naam_2": "Tilburg",
+      "Code_26": "PV30"
+    },
+    "282": {
+      "ID": 282,
+      "RegioS": "GM0183",
+      "Code_1": "GM0183",
+      "Naam_2": "Tubbergen",
+      "Code_26": "PV23"
+    },
+    "283": {
+      "ID": 283,
+      "RegioS": "GM1700",
+      "Code_1": "GM1700",
+      "Naam_2": "Twenterand",
+      "Code_26": "PV23"
+    },
+    "284": {
+      "ID": 284,
+      "RegioS": "GM1730",
+      "Code_1": "GM1730",
+      "Naam_2": "Tynaarlo",
+      "Code_26": "PV22"
+    },
+    "285": {
+      "ID": 285,
+      "RegioS": "GM0737",
+      "Code_1": "GM0737",
+      "Naam_2": "Tytsjerksteradiel",
+      "Code_26": "PV21"
+    },
+    "286": {
+      "ID": 286,
+      "RegioS": "GM0856",
+      "Code_1": "GM0856",
+      "Naam_2": "Uden",
+      "Code_26": "PV30"
+    },
+    "287": {
+      "ID": 287,
+      "RegioS": "GM0450",
+      "Code_1": "GM0450",
+      "Naam_2": "Uitgeest",
+      "Code_26": "PV27"
+    },
+    "288": {
+      "ID": 288,
+      "RegioS": "GM0451",
+      "Code_1": "GM0451",
+      "Naam_2": "Uithoorn",
+      "Code_26": "PV27"
+    },
+    "289": {
+      "ID": 289,
+      "RegioS": "GM0184",
+      "Code_1": "GM0184",
+      "Naam_2": "Urk",
+      "Code_26": "PV24"
+    },
+    "290": {
+      "ID": 290,
+      "RegioS": "GM0344",
+      "Code_1": "GM0344",
+      "Naam_2": "Utrecht",
+      "Code_26": "PV26"
+    },
+    "291": {
+      "ID": 291,
+      "RegioS": "GM1581",
+      "Code_1": "GM1581",
+      "Naam_2": "Utrechtse Heuvelrug",
+      "Code_26": "PV26"
+    },
+    "292": {
+      "ID": 292,
+      "RegioS": "GM0981",
+      "Code_1": "GM0981",
+      "Naam_2": "Vaals",
+      "Code_26": "PV31"
+    },
+    "293": {
+      "ID": 293,
+      "RegioS": "GM0994",
+      "Code_1": "GM0994",
+      "Naam_2": "Valkenburg aan de Geul",
+      "Code_26": "PV31"
+    },
+    "294": {
+      "ID": 294,
+      "RegioS": "GM0858",
+      "Code_1": "GM0858",
+      "Naam_2": "Valkenswaard",
+      "Code_26": "PV30"
+    },
+    "295": {
+      "ID": 295,
+      "RegioS": "GM0047",
+      "Code_1": "GM0047",
+      "Naam_2": "Veendam",
+      "Code_26": "PV20"
+    },
+    "296": {
+      "ID": 296,
+      "RegioS": "GM0345",
+      "Code_1": "GM0345",
+      "Naam_2": "Veenendaal",
+      "Code_26": "PV26"
+    },
+    "297": {
+      "ID": 297,
+      "RegioS": "GM0717",
+      "Code_1": "GM0717",
+      "Naam_2": "Veere",
+      "Code_26": "PV29"
+    },
+    "298": {
+      "ID": 298,
+      "RegioS": "GM0861",
+      "Code_1": "GM0861",
+      "Naam_2": "Veldhoven",
+      "Code_26": "PV30"
+    },
+    "299": {
+      "ID": 299,
+      "RegioS": "GM0453",
+      "Code_1": "GM0453",
+      "Naam_2": "Velsen",
+      "Code_26": "PV27"
+    },
+    "300": {
+      "ID": 300,
+      "RegioS": "GM0983",
+      "Code_1": "GM0983",
+      "Naam_2": "Venlo",
+      "Code_26": "PV31"
+    },
+    "301": {
+      "ID": 301,
+      "RegioS": "GM0984",
+      "Code_1": "GM0984",
+      "Naam_2": "Venray",
+      "Code_26": "PV31"
+    },
+    "302": {
+      "ID": 302,
+      "RegioS": "GM1961",
+      "Code_1": "GM1961",
+      "Naam_2": "Vijfheerenlanden",
+      "Code_26": "PV26"
+    },
+    "303": {
+      "ID": 303,
+      "RegioS": "GM0622",
+      "Code_1": "GM0622",
+      "Naam_2": "Vlaardingen",
+      "Code_26": "PV28"
+    },
+    "304": {
+      "ID": 304,
+      "RegioS": "GM0096",
+      "Code_1": "GM0096",
+      "Naam_2": "Vlieland",
+      "Code_26": "PV21"
+    },
+    "305": {
+      "ID": 305,
+      "RegioS": "GM0718",
+      "Code_1": "GM0718",
+      "Naam_2": "Vlissingen",
+      "Code_26": "PV29"
+    },
+    "306": {
+      "ID": 306,
+      "RegioS": "GM0986",
+      "Code_1": "GM0986",
+      "Naam_2": "Voerendaal",
+      "Code_26": "PV31"
+    },
+    "307": {
+      "ID": 307,
+      "RegioS": "GM0626",
+      "Code_1": "GM0626",
+      "Naam_2": "Voorschoten",
+      "Code_26": "PV28"
+    },
+    "308": {
+      "ID": 308,
+      "RegioS": "GM0285",
+      "Code_1": "GM0285",
+      "Naam_2": "Voorst",
+      "Code_26": "PV25"
+    },
+    "309": {
+      "ID": 309,
+      "RegioS": "GM0865",
+      "Code_1": "GM0865",
+      "Naam_2": "Vught",
+      "Code_26": "PV30"
+    },
+    "310": {
+      "ID": 310,
+      "RegioS": "GM1949",
+      "Code_1": "GM1949",
+      "Naam_2": "Waadhoeke",
+      "Code_26": "PV21"
+    },
+    "311": {
+      "ID": 311,
+      "RegioS": "GM0866",
+      "Code_1": "GM0866",
+      "Naam_2": "Waalre",
+      "Code_26": "PV30"
+    },
+    "312": {
+      "ID": 312,
+      "RegioS": "GM0867",
+      "Code_1": "GM0867",
+      "Naam_2": "Waalwijk",
+      "Code_26": "PV30"
+    },
+    "313": {
+      "ID": 313,
+      "RegioS": "GM0627",
+      "Code_1": "GM0627",
+      "Naam_2": "Waddinxveen",
+      "Code_26": "PV28"
+    },
+    "314": {
+      "ID": 314,
+      "RegioS": "GM0289",
+      "Code_1": "GM0289",
+      "Naam_2": "Wageningen",
+      "Code_26": "PV25"
+    },
+    "315": {
+      "ID": 315,
+      "RegioS": "GM0629",
+      "Code_1": "GM0629",
+      "Naam_2": "Wassenaar",
+      "Code_26": "PV28"
+    },
+    "316": {
+      "ID": 316,
+      "RegioS": "GM0852",
+      "Code_1": "GM0852",
+      "Naam_2": "Waterland",
+      "Code_26": "PV27"
+    },
+    "317": {
+      "ID": 317,
+      "RegioS": "GM0988",
+      "Code_1": "GM0988",
+      "Naam_2": "Weert",
+      "Code_26": "PV31"
+    },
+    "318": {
+      "ID": 318,
+      "RegioS": "GM0457",
+      "Code_1": "GM0457",
+      "Naam_2": "Weesp",
+      "Code_26": "PV27"
+    },
+    "319": {
+      "ID": 319,
+      "RegioS": "GM1960",
+      "Code_1": "GM1960",
+      "Naam_2": "West Betuwe",
+      "Code_26": "PV25"
+    },
+    "320": {
+      "ID": 320,
+      "RegioS": "GM0668",
+      "Code_1": "GM0668",
+      "Naam_2": "West Maas en Waal",
+      "Code_26": "PV25"
+    },
+    "321": {
+      "ID": 321,
+      "RegioS": "GM1969",
+      "Code_1": "GM1969",
+      "Naam_2": "Westerkwartier",
+      "Code_26": "PV20"
+    },
+    "322": {
+      "ID": 322,
+      "RegioS": "GM1701",
+      "Code_1": "GM1701",
+      "Naam_2": "Westerveld",
+      "Code_26": "PV22"
+    },
+    "323": {
+      "ID": 323,
+      "RegioS": "GM0293",
+      "Code_1": "GM0293",
+      "Naam_2": "Westervoort",
+      "Code_26": "PV25"
+    },
+    "324": {
+      "ID": 324,
+      "RegioS": "GM1950",
+      "Code_1": "GM1950",
+      "Naam_2": "Westerwolde",
+      "Code_26": "PV20"
+    },
+    "325": {
+      "ID": 325,
+      "RegioS": "GM1783",
+      "Code_1": "GM1783",
+      "Naam_2": "Westland",
+      "Code_26": "PV28"
+    },
+    "326": {
+      "ID": 326,
+      "RegioS": "GM0098",
+      "Code_1": "GM0098",
+      "Naam_2": "Weststellingwerf",
+      "Code_26": "PV21"
+    },
+    "327": {
+      "ID": 327,
+      "RegioS": "GM0614",
+      "Code_1": "GM0614",
+      "Naam_2": "Westvoorne",
+      "Code_26": "PV28"
+    },
+    "328": {
+      "ID": 328,
+      "RegioS": "GM0189",
+      "Code_1": "GM0189",
+      "Naam_2": "Wierden",
+      "Code_26": "PV23"
+    },
+    "329": {
+      "ID": 329,
+      "RegioS": "GM0296",
+      "Code_1": "GM0296",
+      "Naam_2": "Wijchen",
+      "Code_26": "PV25"
+    },
+    "330": {
+      "ID": 330,
+      "RegioS": "GM1696",
+      "Code_1": "GM1696",
+      "Naam_2": "Wijdemeren",
+      "Code_26": "PV27"
+    },
+    "331": {
+      "ID": 331,
+      "RegioS": "GM0352",
+      "Code_1": "GM0352",
+      "Naam_2": "Wijk bij Duurstede",
+      "Code_26": "PV26"
+    },
+    "332": {
+      "ID": 332,
+      "RegioS": "GM0294",
+      "Code_1": "GM0294",
+      "Naam_2": "Winterswijk",
+      "Code_26": "PV25"
+    },
+    "333": {
+      "ID": 333,
+      "RegioS": "GM0873",
+      "Code_1": "GM0873",
+      "Naam_2": "Woensdrecht",
+      "Code_26": "PV30"
+    },
+    "334": {
+      "ID": 334,
+      "RegioS": "GM0632",
+      "Code_1": "GM0632",
+      "Naam_2": "Woerden",
+      "Code_26": "PV26"
+    },
+    "335": {
+      "ID": 335,
+      "RegioS": "GM1690",
+      "Code_1": "GM1690",
+      "Naam_2": "De Wolden",
+      "Code_26": "PV22"
+    },
+    "336": {
+      "ID": 336,
+      "RegioS": "GM0880",
+      "Code_1": "GM0880",
+      "Naam_2": "Wormerland",
+      "Code_26": "PV27"
+    },
+    "337": {
+      "ID": 337,
+      "RegioS": "GM0351",
+      "Code_1": "GM0351",
+      "Naam_2": "Woudenberg",
+      "Code_26": "PV26"
+    },
+    "338": {
+      "ID": 338,
+      "RegioS": "GM0479",
+      "Code_1": "GM0479",
+      "Naam_2": "Zaanstad",
+      "Code_26": "PV27"
+    },
+    "339": {
+      "ID": 339,
+      "RegioS": "GM0297",
+      "Code_1": "GM0297",
+      "Naam_2": "Zaltbommel",
+      "Code_26": "PV25"
+    },
+    "340": {
+      "ID": 340,
+      "RegioS": "GM0473",
+      "Code_1": "GM0473",
+      "Naam_2": "Zandvoort",
+      "Code_26": "PV27"
+    },
+    "341": {
+      "ID": 341,
+      "RegioS": "GM0050",
+      "Code_1": "GM0050",
+      "Naam_2": "Zeewolde",
+      "Code_26": "PV24"
+    },
+    "342": {
+      "ID": 342,
+      "RegioS": "GM0355",
+      "Code_1": "GM0355",
+      "Naam_2": "Zeist",
+      "Code_26": "PV26"
+    },
+    "343": {
+      "ID": 343,
+      "RegioS": "GM0299",
+      "Code_1": "GM0299",
+      "Naam_2": "Zevenaar",
+      "Code_26": "PV25"
+    },
+    "344": {
+      "ID": 344,
+      "RegioS": "GM0637",
+      "Code_1": "GM0637",
+      "Naam_2": "Zoetermeer",
+      "Code_26": "PV28"
+    },
+    "345": {
+      "ID": 345,
+      "RegioS": "GM0638",
+      "Code_1": "GM0638",
+      "Naam_2": "Zoeterwoude",
+      "Code_26": "PV28"
+    },
+    "346": {
+      "ID": 346,
+      "RegioS": "GM1892",
+      "Code_1": "GM1892",
+      "Naam_2": "Zuidplas",
+      "Code_26": "PV28"
+    },
+    "347": {
+      "ID": 347,
+      "RegioS": "GM0879",
+      "Code_1": "GM0879",
+      "Naam_2": "Zundert",
+      "Code_26": "PV30"
+    },
+    "348": {
+      "ID": 348,
+      "RegioS": "GM0301",
+      "Code_1": "GM0301",
+      "Naam_2": "Zutphen",
+      "Code_26": "PV25"
+    },
+    "349": {
+      "ID": 349,
+      "RegioS": "GM1896",
+      "Code_1": "GM1896",
+      "Naam_2": "Zwartewaterland",
+      "Code_26": "PV23"
+    },
+    "350": {
+      "ID": 350,
+      "RegioS": "GM0642",
+      "Code_1": "GM0642",
+      "Naam_2": "Zwijndrecht",
+      "Code_26": "PV28"
+    },
+    "351": {
+      "ID": 351,
+      "RegioS": "GM0193",
+      "Code_1": "GM0193",
+      "Naam_2": "Zwolle",
+      "Code_26": "PV23"
+    }
+  }
+}
